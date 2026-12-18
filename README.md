@@ -1,5 +1,6 @@
-# Eye_Disease_CNN-LayerCAM
-
+# DATN: Eye_Disease_CNN-LayerCAM
+## 1. Code Verilog
+## 2. Code Python
 | Python | Mục đích sử dụng |
 |---|---|
 | `CNN_Search_BN.py` | Tìm kiến trúc CNN, huấn luyện FP32, QAT và xuất INT8 cho Hospital_A và Hospital_B. Xuất thêm file golden. |
