@@ -56,3 +56,16 @@ CNN_RUNNER thực hiện toàn bộ mạng gồm 5 lớp tích chập conv, lớ
 | 3 | `pack_sd_image.py` | Đóng gói tham số của 2 CNN và LayerCAM thành `sd_image.bin` để nạp vào SD để cấu hình mạng trên FPGA. |
 | 4 | `make_test_images.py` | Tạo ảnh test 64x64 và kết quả mong đợi theo từng lớp, theo cascade và theo CAM. Dùng mô hình numpy bit-exact. |
 | 5 | `host_gui.py` | Giao diện trên PC. Gửi ảnh cho FPGA qua UART, nhận kết quả phân loại và hiện bản đồ nhiệt LayerCAM. |
+
+## 3. Kết quả
+
+Hình dưới đây là kết quả chạy trên FPGA cho 7 loại bệnh về mắt. Mỗi ảnh gồm hai phần: bên trái là ảnh đáy mắt đầu vào, bên phải là bản đồ nhiệt LayerCAM chồng lên ảnh. Vùng màu đỏ và vàng là vùng ảnh ảnh hưởng nhiều nhất đến kết quả phân loại.
+| STT | Bệnh | Ảnh gốc và bản đồ LayerCAM |
+|---|---|---|
+| 1 | Cataract (đục thủy tinh thể) | ![Cataract](Result/Cataract_0853_cam.png) |
+| 2 | Disc Edema (phù gai thị) | ![Disc Edema](Result/Disc_Edema_0956_cam.png) |
+| 3 | Glaucoma (tăng nhãn áp) | ![Glaucoma](Result/Glaucoma_0921_cam.png) |
+| 4 | Macular Scar (sẹo hoàng điểm) | ![Macular Scar](Result/Macular_Scar_0854_cam.png) |
+| 5 | Myopia (cận thị) | ![Myopia](Result/Myopia_0985_cam.png) |
+| 6 | Retinal Detachment (bong võng mạc) | ![Retinal Detachment](Result/Retinal_Detachment_1048_cam.png) |
+| 7 | Retinitis Pigmentosa (viêm võng mạc sắc tố) | ![Retinitis Pigmentosa](Result/Retinitis_Pigmentosa_0937_cam.png) |
