@@ -62,13 +62,12 @@ CNN_RUNNER thực hiện toàn bộ mạng gồm 5 lớp tích chập conv, lớ
 Hình dưới đây là kết quả chạy trên FPGA cho 7 loại bệnh về mắt. Mỗi ảnh gồm hai phần: bên trái là ảnh đáy mắt đầu vào, bên phải là bản đồ nhiệt LayerCAM chồng lên ảnh. Vùng màu đỏ và vàng là vùng ảnh ảnh hưởng nhiều nhất đến kết quả phân loại.
 | STT | Bệnh | Ảnh gốc và bản đồ LayerCAM |
 |---|---|---|
-| 1 | Cataract (đục thủy tinh thể) | ![Cataract](Result/Cataract_0853_cam.png) |
-| 2 | Disc Edema (phù gai thị) | ![Disc Edema](Result/Disc_Edema_0956_cam.png) |
-| 3 | Glaucoma (tăng nhãn áp) | ![Glaucoma](Result/Glaucoma_0921_cam.png) |
-| 4 | Macular Scar (sẹo hoàng điểm) | ![Macular Scar](Result/Macular_Scar_0854_cam.png) |
-| 5 | Myopia (cận thị) | ![Myopia](Result/Myopia_0985_cam.png) |
-| 6 | Retinal Detachment (bong võng mạc) | ![Retinal Detachment](Result/Retinal_Detachment_1048_cam.png) |
-| 7 | Retinitis Pigmentosa (viêm võng mạc sắc tố) | ![Retinitis Pigmentosa](Result/Retinitis_Pigmentosa_0937_cam.png) |
+| 1 | Disc Edema (phù gai thị) | ![Disc Edema](Result/Disc_Edema_0956_cam.png) |
+| 2 | Glaucoma (tăng nhãn áp) | ![Glaucoma](Result/Glaucoma_0921_cam.png) |
+| 3 | Macular Scar (sẹo hoàng điểm) | ![Macular Scar](Result/Macular_Scar_0854_cam.png) |
+| 4 | Myopia (cận thị) | ![Myopia](Result/Myopia_0985_cam.png) |
+| 5 | Retinal Detachment (bong võng mạc) | ![Retinal Detachment](Result/Retinal_Detachment_1048_cam.png) |
+| 6 | Retinitis Pigmentosa (viêm võng mạc sắc tố) | ![Retinitis Pigmentosa](Result/Retinitis_Pigmentosa_0937_cam.png) |
 
 ### 4. Tài liệu tham khảo
 Tài liệu tham khảo: [GG Drive](https://drive.google.com/drive/folders/1mOy0b1BFljITcmMilCEZlqIpLzcXy4iq?usp=sharing)
