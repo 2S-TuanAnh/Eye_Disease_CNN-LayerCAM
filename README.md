@@ -69,3 +69,6 @@ Hình dưới đây là kết quả chạy trên FPGA cho 7 loại bệnh về m
 | 5 | Myopia (cận thị) | ![Myopia](Result/Myopia_0985_cam.png) |
 | 6 | Retinal Detachment (bong võng mạc) | ![Retinal Detachment](Result/Retinal_Detachment_1048_cam.png) |
 | 7 | Retinitis Pigmentosa (viêm võng mạc sắc tố) | ![Retinitis Pigmentosa](Result/Retinitis_Pigmentosa_0937_cam.png) |
+
+### 4. Tài liệu tham khảo
+Tài liệu tham khảo: [GG Drive](https://drive.google.com/drive/folders/1mOy0b1BFljITcmMilCEZlqIpLzcXy4iq?usp=sharing)
