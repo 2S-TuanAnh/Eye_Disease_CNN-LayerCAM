@@ -1,4 +1,4 @@
-# DATN: Thiết kế và triển khai bộ tăng tốc mạng nơ-ron tích chập (CNN) trên nền tảng FPGA để phân loại bệnh về mắt
+# DATN: "Thiết kế và triển khai bộ tăng tốc mạng nơ-ron tích chập (CNN) trên nền tảng FPGA để phân loại bệnh về mắt"
 ## 1. Code Verilog
 ## File Verilog
 
